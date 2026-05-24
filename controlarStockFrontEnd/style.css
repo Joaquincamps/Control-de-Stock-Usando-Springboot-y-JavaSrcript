@@ -1,0 +1,18 @@
+.table-container {
+            background-color: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+        }
+        .thead-custom {
+            background-color: #f8f9fa;
+            border-bottom: 2px solid #dee2e6;
+        }
+        .tr-product {
+            transition: all 0.2s ease;
+            vertical-align: middle;
+        }
+        .td-id {
+            font-weight: 600;
+            color: #6c757d;
+        }
